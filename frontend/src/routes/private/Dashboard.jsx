@@ -7,7 +7,7 @@ import { useDashboard } from "../../hooks/useDashboard";
 
 const Dashboard = () => {
   const { data, isLoading, isError, error } = useDashboard();
-  console.log(data.recentPolicies);
+ 
 
   const userName =
     localStorage.getItem("userName") || data?.user?.name || "User";

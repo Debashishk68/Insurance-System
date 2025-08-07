@@ -5,7 +5,7 @@ import { usePolicies } from '../../hooks/useAddPolicy';
 
 const PolicyDetails = () => {
   const { data: policies, isLoading, isError } = usePolicies();
-   console.log(policies?.policy[0]?.status)
+   
   return (
     <div className="flex">
       <Sidebar />
